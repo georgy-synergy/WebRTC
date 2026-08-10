@@ -13,7 +13,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "WebRTC",
-            path: "WebRTC-M141.xcframework.zip"
+            path: "WebRTC-M134.xcframework.zip"
         ),
     ]
 )
